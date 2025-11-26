@@ -1,0 +1,86 @@
+@font-face {
+    font-family:"BNazanin" ;
+    src: url("rec/fonts/BNazanin.ttf");
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    box-sizing: border-box;
+    font-family: "BNazanin";
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    color: white;
+    background-color: #262626;
+}
+
+.logo{
+    font-family: BNazanin;
+    font-size: 30px;
+}
+
+.menu-area ul{
+    display: flex;
+    list-style: none;
+}
+.menu-area ul li{
+    margin: 0 25px ;
+
+}
+
+.menu-area ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.contact-btn button{
+    color: white;
+    cursor: pointer;
+    font-weight: 900;
+    background: transparent;
+    padding: 12px 30px;
+    border: 2px solid #fff;
+    border-radius: 4px;
+}
+
+
+.header-area{
+    height: 100vh;
+    background-image: url("rec/images/1.jpg");
+    background-size: cover;
+    background-position: center center;
+}
+
+@media(max-width:1000px ){
+
+    nav{
+
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-area ul{
+        padding: 0;
+    }
+
+    .header-area ul li{
+        margin: 0 25px 0 0;
+    }
+
+}
+
+@media(max-width: 600px){
+
+    nav{
+        padding: 30px;
+    }
+}
